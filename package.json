@@ -1,6 +1,6 @@
 {
   "name": "jk-vue-comps",
-  "version": "0.2.37",
+  "version": "0.2.38",
   "description": "jk-vue-comps",
   "type": "module",
   "sideEffects": false,
@@ -53,7 +53,7 @@
     "vite": "8.4.1",
     "vite-plugin-dts": "^5.1.2",
     "rimraf": "^6.1.4",
-    "vue": "3.5.46",
+    "vue": "3.5.47",
     "vue-tsc": "^3.3.14"
   }
 }
